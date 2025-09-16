@@ -1,0 +1,62 @@
+table{
+    margin: 150px auto;
+    height: 200px;
+    width: 200px;
+    border-spacing: 10px;
+     border-radius: 15px;
+     border-spacing: 15px; 
+;
+
+}
+td{
+   font-size: 25px;
+   cursor: pointer;
+   text-align: center;
+   padding: 13px;
+   color: gray;
+   border-radius: 15px;
+   font-family: Arial, sans-serif;
+  
+  
+
+
+}
+th{ 
+    font-size: 50px;
+    text-align: center;
+     padding: 5px;
+     text-shadow: 3px 3px #ed9f18d3;
+     font-family: Arial, sans-serif;
+      border-radius: 15px;
+      border-spacing: 15px; 
+
+}
+input{
+    font-size: 50px;
+     border-radius: 15px;
+     border-spacing: 15px; 
+     height: 70px;
+     background-color: blanchedalmond;
+}
+a{
+    color: grey;
+}
+body {
+    background-image: url("image.png");
+    background-repeat: no-repeat; /* stops repeating */
+    background-size: cover; 
+    background-color: rgb(249, 245, 250);
+  font-family: Arial, sans-serif;
+   border-radius: 35px;
+     /* makes the image cover full screen */
+}
+td:hover{
+    background-color:wheat;
+}
+
+border:hover{
+    color:black;
+    width: 3px;
+    height: 3px;
+     
+}
